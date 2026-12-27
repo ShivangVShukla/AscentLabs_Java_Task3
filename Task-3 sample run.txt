@@ -1,0 +1,42 @@
+ADDING CLUB MEMBERS
+Shivang Shukla added successfully.
+Rahul Sharma added successfully.
+Aarav Patel added successfully.
+Priya Singh added successfully.
+
+========== CLUB MEMBERS ==========
+
+ID       : 101
+Name     : Shivang Shukla
+Email    : shivang@gmail.com
+Role     : President
+Duties   : Managing the club and coordinating all activities.
+
+ID       : 102
+Name     : Rahul Sharma
+Email    : rahul@gmail.com
+Role     : Treasurer
+Duties   : Managing club finances and maintaining expense records.
+
+ID       : 103
+Name     : Aarav Patel
+Email     : aarav@gmail.com
+Role     : Volunteer
+Duties   : Assisting with event arrangements and club activities.
+
+ID       : 104
+Name     : Priya Singh
+Email    : priya@gmail.com
+Role     : Volunteer
+Duties   : Assisting with event arrangements and club activities.
+
+========== PERMISSION CHECKS ==========
+Shivang Shukla is authorized to perform APPROVE_BUDGET.
+Rahul Sharma is authorized to perform MANAGE_FUNDS.
+Aarav Patel is NOT authorized to perform APPROVE_BUDGET.
+
+========== REMOVE MEMBER ==========
+Priya Singh removed successfully.
+
+========== ADD NEW MEMBER ==========
+Neha Verma added successfully.
